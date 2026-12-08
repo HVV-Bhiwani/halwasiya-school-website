@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d3a"><meta name="description" content="Halwasiya Vidya Vihar Sr. Sec. School, Bhiwani"><title>Campus Life | Halwasiya Vidya Vihar</title><link rel="stylesheet" href="assets/style.css"></head><body>
+<div class="top"><span>📍 Bhiwani, Haryana, India</span><span>Learning • Values • Innovation • Excellence</span></div>
+<header><div class="nav">
+<a class="brand" href="index.html"><div class="crest">H</div><div><b>HALWASIYA VIDYA VIHAR</b><small>SR. SEC. SCHOOL · BHIWANI</small></div></a>
+<button class="hamb" aria-label="Toggle menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="index.html" data-page="index.html">Home</a><a href="about.html" data-page="about.html">About</a><a href="campus.html" data-page="campus.html">Campus Life</a><a href="gallery.html" data-page="gallery.html">Gallery</a><a href="notices.html" data-page="notices.html">Notices</a><a href="contact.html" data-page="contact.html">Contact</a>
+</nav></div></header>
+<main>
+<section class="page-hero"><div class="kicker">People & places</div><h1>Campus Life</h1><p>Meet the people and explore the spaces that make our school community special.</p></section>
+<section class="people"><div class="wrap"><div class="heading reveal"><small>People who inspire us</small><h2>Our School Community</h2><p>Celebrating the people who support, guide and inspire our students.</p></div><div class="people-grid">
+<div class="person reveal"><div class="avatar">👨‍🏫</div><h3>Principal</h3><p>Leadership that guides our learning community.</p></div><div class="person reveal"><div class="avatar">👩‍💼</div><h3>Administrator</h3><p>Supporting the smooth functioning of our school.</p></div><div class="person reveal"><div class="avatar">🎖️</div><h3>NCC Candidates</h3><p>Discipline, dedication and service.</p></div></div></div></section>
+<section class="activities campus-albums"><div class="wrap">
+<div class="heading reveal"><small>Spaces to discover</small><h2>Campus Life</h2><p>Choose a space to explore its photo album. Add photos and select one as the thumbnail.</p></div>
+<div id="campusAlbumGrid" class="campus-album-grid" aria-live="polite"></div>
+<div id="campusAlbumView" class="campus-album-view" hidden>
+<div class="album-toolbar"><button class="back-button" id="albumBack">← Back to Campus Life</button><div class="album-actions"><label class="upload-button" for="albumUpload">＋ Add Photos</label><input id="albumUpload" type="file" accept="image/*" multiple><button class="back-button" id="setAlbumCover" disabled>Set Thumbnail</button></div></div>
+<div class="album-title-row"><div><div class="kicker" style="color:#1d4f91">CAMPUS PHOTO ALBUM</div><h2 id="albumTitle"></h2><p id="albumCount"></p></div></div>
+<div id="albumPhotoGrid" class="album-photo-grid" aria-live="polite"></div>
+<p class="upload-note">Photos are saved in this browser on this device. They are not automatically published online.</p>
+</div>
+</div></section>
+<div class="photo-lightbox" id="albumLightbox" hidden><button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button><button class="lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button><img id="lightboxImage" alt="Selected campus photo"><button class="lightbox-next" id="lightboxNext" aria-label="Next photo">›</button></div>
+</main><footer>© <span id="year"></span> Halwasiya Vidya Vihar Sr. Sec. School, Bhiwani · Student IT Exhibition Project</footer><div class="toast" id="toast"></div><script src="assets/site.js"></script></body></html>
