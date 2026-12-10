@@ -35,7 +35,7 @@
  <section class="dark-band"><div class="section"><div class="split"><div><div class="eyebrow">The Halwasiya spirit</div><h2>Strong roots. Open horizons.</h2><p>Our school story is shaped by generations of learners, dedicated educators and families who believe in the power of education. We celebrate the values that help students grow into thoughtful and responsible citizens.</p><button class="btn btn-gold" data-go="leadership">Meet our leadership →</button></div><div><div class="eyebrow">At a glance</div><h2 style="font-size:34px">A broad learning experience.</h2><p>Academic foundations · Digital learning · Science and innovation · Sports and fitness · Arts and culture · Community engagement</p><p style="font-size:11px;color:#aab8c4">*Class X result figure is based on the school's published 2026 mandatory disclosure.</p></div></div></div></section>
  <section class="section"><div class="section-head"><div class="eyebrow">From the school leadership</div><h2>Education with purpose.</h2></div><div class="quote-grid">
   <article class="quote-card"><p class="section-intro">“The goal of education is the advancement of knowledge and the dissemination of truth.”</p><div class="person"><img src="https://halwasiyavidyavihar.in/images/Administrator.jpg" alt="Dr Shamsher Singh, school administrator"><div><strong>Dr. Shamsher Singh</strong><small>Administrator</small></div></div></article>
-  <article class="quote-card"><p class="section-intro">“Education is about awakening — building character, enriching minds and creating experiences that last a lifetime.”</p><div class="person"><div class="principal-monogram" aria-label="Principal profile placeholder">DV</div><div><strong>Mr. Deepak Vasisth</strong><small>Principal</small></div></div></article>
+  <article class="quote-card"><p class="section-intro">“Education is about awakening — building character, enriching minds and creating experiences that last a lifetime.”</p><div class="person"><img class="principal-quote-photo" src="assets/images/principal-deepak-vasisth.webp" alt="Mr. Deepak Vasisth, Principal of Halwasiya Vidya Vihar"><div><strong>Mr. Deepak Vasisth</strong><small>Principal</small></div></div></article>
  </div><p class="source-links">Leadership details: <a href="https://halwasiyavidyavihar.in/AdministrativeMessage.aspx" target="_blank" rel="noopener">Administrator's message</a> · <a href="https://halwasiyavidyavihar.in/principleMessage.aspx" target="_blank" rel="noopener">Principal's message</a></p></section>
 </section>
 
@@ -53,8 +53,8 @@
  <div class="page-heading"><div class="eyebrow">People who guide us</div><h1>Leadership & guidance.</h1><p>Meet the school leaders whose messages and educational vision are shared through the school's official publications.</p></div>
  <section class="section"><div class="profile-grid">
   <article class="profile"><img src="https://halwasiyavidyavihar.in/images/Administrator.jpg" alt="Dr Shamsher Singh, Administrator of Halwasiya Vidya Vihar"><div class="profile-copy"><small>Administrator</small><h3>Dr. Shamsher Singh</h3><p>H.E.S. I (Retd.). His published message emphasises curiosity, confidence, balanced learning and a supportive school community.</p><a class="text-link" href="https://halwasiyavidyavihar.in/AdministrativeMessage.aspx" target="_blank" rel="noopener">Read administrator's message ↗</a></div></article>
-  <article class="profile"><div class="principal-profile-art" aria-label="Principal profile placeholder"><span>DV</span><small>PRINCIPAL</small></div><div class="profile-copy"><small>Principal</small><h3>Mr. Deepak Vasisth</h3><p>Principal of Halwasiya Vidya Vihar. Leading the school community with a focus on learning, values and student development.</p><a class="text-link" href="https://halwasiyavidyavihar.in/principleMessage.aspx" target="_blank" rel="noopener">Read principal's message ↗</a></div></article>
- </div><p class="notice">The administrator portrait is linked from the school's official website. The principal name has been updated to Mr. Deepak Vasisth as provided. Add an approved current portrait and official message before public release.</p></section>
+  <article class="profile"><img class="principal-leadership-photo" src="assets/images/principal-deepak-vasisth.webp" alt="Mr. Deepak Vasisth, Principal of Halwasiya Vidya Vihar"><div class="profile-copy"><small>Principal</small><h3>Mr. Deepak Vasisth</h3><p>Principal of Halwasiya Vidya Vihar. Leading the school community with a focus on learning, values and student development.</p><a class="text-link" href="https://halwasiyavidyavihar.in/principleMessage.aspx" target="_blank" rel="noopener">Read principal's message ↗</a></div></article>
+ </div><p class="notice">The administrator and principal portraits are displayed for the school leadership profiles.</p></section>
 </section>
 
 <section class="page" id="facilities">
@@ -87,8 +87,15 @@
 
 <section class="page" id="gallery">
  <div class="page-heading"><div class="eyebrow">A glimpse of school life</div><h1>Campus & celebrations.</h1><p>Photographs from campus life, the Atal Tinkering Lab, computer learning, activities and primary school.</p></div>
- <section class="section"><div class="gallery-controls"><button class="filter active" data-filter="all">All photographs</button><button class="filter" data-filter="campus">Campus</button><button class="filter" data-filter="awards">Achievements</button><button class="filter" data-filter="events">Events</button><button class="filter" data-filter="atal">ATL</button><button class="filter" data-filter="computer">Computer Lab</button><button class="filter" data-filter="activity">Activities</button><button class="filter" data-filter="primary">Primary</button></div>
- <div class="gallery-grid">
+ <section class="section">
+ <div class="gallery-browser" id="galleryBrowser">
+  <div class="gallery-intro"><div class="eyebrow">Browse by collection</div><h2>Explore our gallery</h2><p>Choose a category to view its photographs.</p></div>
+  <div class="gallery-categories" id="galleryCategories" aria-label="Gallery categories"></div>
+ </div>
+ <div class="gallery-detail" id="galleryDetail" hidden>
+  <div class="gallery-detail-head"><div><div class="eyebrow">Photo collection</div><h2 id="galleryCategoryTitle">Campus</h2><p id="galleryCategoryDescription">Photographs from this category.</p></div><button class="gallery-back" id="galleryBack" type="button">← All categories</button></div>
+  <div class="gallery-grid">
+
   <div class="gallery-item" data-category="campus"><img src="https://halwasiyavidyavihar.in/insepection/about2.jpg" alt="Aerial view of school campus"><span>Campus overview</span></div>
   <div class="gallery-item" data-category="campus"><img src="https://halwasiyavidyavihar.in/insepection/about.jpg" alt="School building and grounds"><span>School grounds</span></div>
   <div class="gallery-item" data-category="awards"><img src="https://images.bhaskarassets.com/thumb/730x0/web2images/521/2023/04/28/dbcl1682584519644a33c79794027bwn3_1682622962.jpg" alt="Prize distribution ceremony"><span>Prize distribution</span></div>
@@ -127,6 +134,7 @@
   <div class="gallery-item" data-category="primary"><img src="assets/images/school-gallery/primary/primary-11.jpeg" alt="Primary School photograph 11" loading="lazy"><span>Primary School · 11</span></div>
   <div class="gallery-item" data-category="primary"><img src="assets/images/school-gallery/primary/primary-12.jpeg" alt="Primary School photograph 12" loading="lazy"><span>Primary School · 12</span></div>
   <div class="gallery-item" data-category="primary"><img src="assets/images/school-gallery/primary/primary-13.jpeg" alt="Primary School photograph 13" loading="lazy"><span>Primary School · 13</span></div>
+ </div>
  </div>
  <p class="notice">For additional official event photographs, visit the school's <a href="https://www.halwasiyavidyavihar.in/howGalleryCategory.aspx" target="_blank" rel="noopener">photo gallery</a> and <a href="https://halwasiyavidyavihar.in/Prospectus2024-25.pdf#page=26" target="_blank" rel="noopener">Our Glorious Occasions prospectus page</a>.</p></section>
 </section>
